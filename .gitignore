@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local app data
+.usage-dashboard/
+usage-dashboard.html
+site/
+
+# OS files
+.DS_Store
+
+# Editor files
+.idea/
+.vscode/
+
+# Logs
+*.log
